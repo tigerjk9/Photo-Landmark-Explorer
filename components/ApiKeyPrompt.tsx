@@ -18,13 +18,13 @@ const ApiKeyPrompt: React.FC<ApiKeyPromptProps> = ({ apiKey, onApiKeySubmit }) =
 
     return (
         <div className="mb-8 p-6 bg-white/30 backdrop-blur-sm rounded-lg">
-            <div className="flex justify-between items-center mb-4">
-               <h2 className="text-xl font-semibold text-stone-700">Google Gemini API 키</h2>
+            <div className="flex flex-wrap justify-between items-center gap-2 mb-4">
+               <h2 className="text-xl font-semibold text-stone-700 text-left"><span className="text-rose-500 mr-1">2.</span>Gemini API 키</h2>
                <a 
                     href="https://aistudio.google.com/app/apikey" 
                     target="_blank" 
                     rel="noopener noreferrer" 
-                    className="text-sm bg-indigo-500 hover:bg-indigo-600 text-white font-semibold py-1 px-3 rounded-full transition duration-300 transform hover:scale-105"
+                    className="text-sm bg-indigo-500 hover:bg-indigo-600 text-white font-semibold py-1 px-3 rounded-full whitespace-nowrap transition duration-300 transform hover:scale-105"
                 >
                     키 받으러 가기
                 </a>

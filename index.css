@@ -1,0 +1,32 @@
+/* 한국어는 어절 단위로 줄을 바꿔 '탐험\n가'처럼 낱말이 잘리지 않게 한다. */
+body {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+/* 키보드로 이동할 때 지금 어디에 있는지 보이게 한다. */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+[role='button']:focus-visible {
+  outline: 3px solid #f43f5e;
+  outline-offset: 2px;
+}
+
+/* 사진 끌어놓기 영역 */
+.drop-zone {
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+.drop-zone.is-dragging {
+  transform: scale(1.01);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-bounce {
+    animation: none !important;
+  }
+  .drop-zone,
+  button {
+    transition: none !important;
+  }
+}
